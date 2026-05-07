@@ -35,11 +35,11 @@ No se contempla en este Software:
 Resumen de los puntos que se contemplan:
 
   * [_Recepciones de Proveedor:_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Recepciones%20de%20proveedor.md) Entradas de mercancía desde órdenes de recepción o pedidos pendientes de proveedor.
-  * [_Expediciones de Cliente:_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Expediciones%20de%20clientes.md)_ Salidas de mercancía desde órdenes de carga para generar albaranes a clientes.
-  * [_Expediciones de Albaranes de Envíos:_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Expediciones%20de%20Albaranes%20de%20envío.md)_ : Salidas de mercancia desde órdenes de carga generadas con albaranes de envío del tipo "Envío a almacén", "Envío a cliente", "Envío a Proveedor", "Envío por Traspaso".
-  * [_Expediciones de Pedidos de Clientes:_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Expediciones%20de%20pedidos%20de%20clientes.md)_ : Salidas de mercancia desde pedidos de clientes sin necesidad de crear órdenes de carga.
+  * [_Expediciones de Cliente:_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Expediciones%20de%20clientes.md) Salidas de mercancía desde órdenes de carga para generar albaranes a clientes.
+  * [_Expediciones de Albaranes de Envíos:_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Expediciones%20de%20Albaranes%20de%20envío.md) Salidas de mercancia desde órdenes de carga generadas con albaranes de envío del tipo "Envío a almacén", "Envío a cliente", "Envío a Proveedor", "Envío por Traspaso".
+  * [_Expediciones de Pedidos de Clientes:_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Expediciones%20de%20pedidos%20de%20clientes.md) Salidas de mercancia desde pedidos de clientes sin necesidad de crear órdenes de carga.
   * Regularizaciones: Entradas y salidas de artículos de almacén con distintos instrumentos, inventarios, regularizaciones, traspasos.
-    * [_Inventarios_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Inventarios.md)_
+    * [_Inventarios_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Inventarios.md)
     * [_Regularización ubicaciones_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Regularización%20de%20Ubicaciones.md)
     * [_Entradas Manuales_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Entradas%20manuales.md)
     * [_Salidas Manuales_](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Salidas%20Manuales.md)

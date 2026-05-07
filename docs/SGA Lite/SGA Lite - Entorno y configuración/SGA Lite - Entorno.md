@@ -24,7 +24,7 @@ Tras haber iniciado sesión en el almacén desde el segundo login, automáticame
 
   
 
-En el menú de la aplicación (2) arriba a la izquierda, se encuentran todos los procesos que podrá realizar/ejecutar el usuario. La explicación de uso de cada uno de ellos la encontrarás en la  _[sección SGA Lite - Funcionalidad](https://ayuda.ahora.es/{{producto}}/154000298200)_.
+En el menú de la aplicación (2) arriba a la izquierda, se encuentran todos los procesos que podrá realizar/ejecutar el usuario. La explicación de uso de cada uno de ellos la encontrarás en la  [sección SGA Lite - Funcionalidad](../SGA%20Lite%20-%20Funcionalidad/SGA%20Lite%20-%20Entradas%20manuales.md).
 
   
 
